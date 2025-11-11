@@ -1,0 +1,24 @@
+raw_pdf_dir: data/data
+text_output_dir: artifacts/text
+skills_path: resources/skills.txt
+weak_labels_output_dir: artifacts/ner
+train_split: 0.8
+val_split: 0.1
+test_split: 0.1
+entities:
+  - NAME
+  - EMAIL
+  - PHONE
+  - SKILL
+model:
+  pretrained_model_name: bert-base-cased
+  max_length: 256
+  learning_rate: 3.0e-5
+  weight_decay: 0.01
+  num_train_epochs: 5
+  warmup_ratio: 0.1
+  train_batch_size: 8
+  eval_batch_size: 8
+  gradient_accumulation_steps: 1
+  output_dir: artifacts/model
+seed: 1337

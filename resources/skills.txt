@@ -1,0 +1,55 @@
+python
+java
+c++
+project management
+data analysis
+machine learning
+deep learning
+sql
+aws
+gcp
+azure
+docker
+kubernetes
+pandas
+numpy
+react
+javascript
+html
+css
+linux
+communication
+leadership
+teamwork
+time management
+negotiation
+salesforce
+public speaking
+customer service
+jira
+tableau
+power bi
+spark
+hadoop
+c#
+scala
+php
+node.js
+express
+flutter
+swift
+kotlin
+android
+ios
+matlab
+statistics
+nlp
+computer vision
+opencv
+pytorch
+tensorflow
+ETL
+quality assurance
+business analysis
+devops
+information security

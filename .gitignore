@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+.env/
+
+# Project artifacts and data
+artifacts/
+data/
+*.pdf
+
+# Editor / OS
+.vscode/
+.DS_Store
+*.swp
